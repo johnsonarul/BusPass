@@ -1,0 +1,24 @@
+<?php
+// Razorpay API Credentials
+// Get these from: https://dashboard.razorpay.com/app/keys
+define('RAZORPAY_KEY_ID', 'YOUR_RAZORPAY_KEY_ID');
+define('RAZORPAY_KEY_SECRET', 'YOUR_RAZORPAY_KEY_SECRET');
+
+// App Configuration
+define('APP_NAME', 'Smart Bus Portal');
+define('CURRENCY', 'INR');
+
+// Email Configuration
+define('SMTP_HOST', 'smtp.gmail.com');
+define('SMTP_USER', 'YOUR_EMAIL@gmail.com');
+define('SMTP_PASS', 'YOUR_APP_PASSWORD');
+define('SMTP_PORT', 587);
+define('SMTP_SECURE', 'tls');
+define('SENDER_NAME', 'Smart Bus Portal');
+
+// Twilio SMS Configuration
+define('SMS_GATEWAY', 'TWILIO'); 
+define('TWILIO_SID', 'YOUR_TWILIO_SID'); 
+define('TWILIO_TOKEN', 'YOUR_TWILIO_TOKEN');
+define('TWILIO_FROM', 'YOUR_TWILIO_NUMBER');
+?>

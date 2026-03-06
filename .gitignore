@@ -1,0 +1,70 @@
+# Security & Environment
+.env*
+*.secret
+*.pem
+*.key
+*.cert
+*.p12
+*.cer
+*.pfx
+*.asc
+credentials.json
+config.php
+db_connect.php
+secrets.yml
+secrets.json
+*private_key*
+*api_key*
+
+# Credentials & SSH
+id_rsa
+id_dsa
+*.pub
+authorized_keys
+known_hosts
+*.gpg
+*.pgp
+
+# Dependencies
+/vendor/
+/node_modules/
+
+# IDEs and Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+.project
+.settings/
+.vscode/launch.json
+
+# OS Specific
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Logs and Temporaries
+*.log
+error_log
+/tmp/
+/temp/
+access_log
+
+# Build & Cache
+/dist/
+/build/
+.cache/
+.npm/
+.eslintcache
+
+# Database
+*.sqlite
+*.db
+*.sql
+!database.sql
+/database_backups/
+
+# Project Specific
+/uploads/
+/assets/uploads/
